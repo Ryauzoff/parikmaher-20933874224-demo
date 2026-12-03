@@ -117,6 +117,9 @@
   .hero__tel b { font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
   .hero__note { position: absolute; z-index: 3; right: var(--v-gutter); top: clamp(5rem, 14vh, 9rem); text-align: right; display: grid; gap: .3em; font-size: var(--v-t-sm); }
   .hero__note .v-nums { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); letter-spacing: -.01em; }
+  /* фото клиента тёмное, но в правом верхнем углу проходит светлая линия светильников – подпись часов притеняем */
+  .hero__note { padding: .55em .9em; border-radius: 14px; background: rgb(16 12 10 / .55); box-shadow: 0 0 0 1px rgb(242 233 221 / .14);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
 
   /* расписание «Сегодня в кресле» встаёт на место оффера */
   .shift { position: absolute; z-index: 3; left: var(--v-gutter); bottom: clamp(7rem, 18vh, 12rem); max-width: min(40rem, 86vw); display: grid; gap: var(--v-4); }
